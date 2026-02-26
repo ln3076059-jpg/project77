@@ -1,0 +1,157 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Quản lý sản phẩm</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="vendor/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+  <link href="vendor/datatables/dataTables.bootstrap4.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style-admin.css">
+  <link rel="stylesheet" href="css/sb-admin2-theme.css">
+  <link rel="stylesheet" href="css/admin-pro.css">
+</head>
+<body class="fixed-nav sticky-footer bg-dark admin-shell" id="page-top">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top" id="mainNav">
+    <a class="navbar-brand" href="admin.html">TRANG CHỦ ADMIN</a>
+    <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarResponsive">
+      <ul class="navbar-nav navbar-sidenav" id="exampleAccordion">
+        <li class="nav-item" data-toggle="tooltip" data-placement="right" title="Tổng quan">
+          <a class="nav-link" href="admin.html"><i class="fa fa-fw fa-dashboard"></i><span class="nav-link-text">Tổng quan</span></a>
+        </li>
+        <li class="nav-item" data-toggle="tooltip" data-placement="right" title="Thống kê doanh thu">
+          <a class="nav-link" href="thongke.html"><i class="fa fa-fw fa-area-chart"></i><span class="nav-link-text">Thống kê doanh thu</span></a>
+        </li>
+        <li class="nav-item" data-toggle="tooltip" data-placement="right" title="Quản lý tài khoản">
+          <a class="nav-link" href="qltk.html"><i class="fa fa-fw fa-table"></i><span class="nav-link-text">Quản lý tài khoản</span></a>
+        </li>
+        <li class="nav-item" data-toggle="tooltip" data-placement="right" title="Quản lý sản phẩm">
+          <a class="nav-link" href="qlsp1.html"><i class="fa fa-fw fa-cubes"></i><span class="nav-link-text">Quản lý sản phẩm</span></a>
+        </li>
+        <li class="nav-item" data-toggle="tooltip" data-placement="right" title="Quản lý đơn hàng">
+          <a class="nav-link" href="qldh.html"><i class="fa fa-fw fa-shopping-cart"></i><span class="nav-link-text">Quản lý đơn hàng</span></a>
+        </li>
+        <li class="nav-item" data-toggle="tooltip" data-placement="right" title="Quản lý hình ảnh">
+          <a class="nav-link" href="qlslide.html"><i class="fa fa-fw fa-image"></i><span class="nav-link-text">Quản lý hình ảnh</span></a>
+        </li>
+      </ul>
+
+      <ul class="navbar-nav sidenav-toggler">
+        <li class="nav-item"><a class="nav-link text-center" id="sidenavToggler"><i class="fa fa-fw fa-angle-left"></i></a></li>
+      </ul>
+
+      <ul class="navbar-nav ml-auto admin-top-actions align-items-center">
+        <li class="nav-item mr-2">
+          <form class="form-inline admin-global-search">
+            <div class="input-group">
+              <input class="form-control" id="adminGlobalSearch" type="text" placeholder="Tìm kiếm nhanh...">
+              <div class="input-group-append">
+                <button class="btn btn-primary" type="button"><i class="fa fa-search"></i></button>
+              </div>
+            </div>
+          </form>
+        </li>
+        <li class="nav-item dropdown no-arrow mx-1">
+          <a class="nav-link dropdown-toggle" href="#" id="alertsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            <i class="fa fa-bell-o fa-fw"></i>
+            <span class="badge badge-danger badge-counter">3</span>
+          </a>
+          <div class="dropdown-menu dropdown-menu-right shadow" aria-labelledby="alertsDropdown">
+            <span class="dropdown-item-text font-weight-bold">Thông báo mới</span>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item" href="#">2 đơn hàng đang chờ xác nhận</a>
+            <a class="dropdown-item" href="#">Tồn kho sản phẩm #SP102 thấp</a>
+            <a class="dropdown-item" href="#">Khách hàng mới vừa đăng ký</a>
+          </div>
+        </li>
+        <li class="nav-item dropdown no-arrow">
+          <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            <i class="fa fa-user-circle-o fa-fw"></i>
+          </a>
+          <div class="dropdown-menu dropdown-menu-right shadow" aria-labelledby="userDropdown">
+            <a class="dropdown-item" href="#"><i class="fa fa-user mr-2"></i>Thông tin tài khoản</a>
+            <a class="dropdown-item" href="#"><i class="fa fa-cog mr-2"></i>Cài đặt</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item" href="../login.html"><i class="fa fa-sign-out mr-2"></i>Đăng xuất</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="content-wrapper">
+    <div class="container-fluid">
+      <div class="admin-page-heading">
+        <div>
+          <h1>Quản lý danh mục sản phẩm</h1>
+          <div class="meta">Cập nhật thông tin sản phẩm, giá bán và tồn kho.</div>
+        </div>
+      </div>
+
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="admin.html">Bảng điều khiển</a></li>
+        <li class="breadcrumb-item active">Quản lý sản phẩm</li>
+      </ol>
+
+      <div class="card mb-3">
+        <div class="card-header d-flex justify-content-between align-items-center">
+          <span><i class="fa fa-cubes"></i> Danh mục sản phẩm</span>
+          <div class="admin-toolbar">
+            <button class="btn-soft btn-create"><i class="fa fa-plus"></i> Thêm sản phẩm</button>
+            <button class="btn-soft btn-danger-soft"><i class="fa fa-trash"></i> Xóa đã chọn</button>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="table-responsive">
+            <table class="table table-bordered table-hover" id="dataTable" width="100%" cellspacing="0">
+              <thead>
+                <tr>
+                  <th>SKU</th>
+                  <th>Ảnh</th>
+                  <th>Tên sản phẩm</th>
+                  <th>Danh mục</th>
+                  <th>Giá</th>
+                  <th>Tồn kho</th>
+                  <th>Trạng thái</th>
+                  <th>Thao tác</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>SP-1001</td><td><img class="preview-img" src="images/products/1.jpg" alt="sp1"></td><td>Ắc quy Rocket SMF 100Ah 12V</td><td>Ắc quy</td><td>2.400.000đ</td><td>18</td><td><span class="status-badge success">Đang bán</span></td><td class="row-actions"><button class="btn btn-sm btn-outline-primary btn-edit">Sửa</button><button class="btn btn-sm btn-outline-danger btn-delete" data-name="sản phẩm SP-1001">Xóa</button></td></tr>
+                <tr><td>SP-1002</td><td><img class="preview-img" src="images/products/2.jpg" alt="sp2"></td><td>Đèn LED âm trần 24W</td><td>Đèn LED</td><td>180.000đ</td><td>120</td><td><span class="status-badge info">Nổi bật</span></td><td class="row-actions"><button class="btn btn-sm btn-outline-primary btn-edit">Sửa</button><button class="btn btn-sm btn-outline-danger btn-delete" data-name="sản phẩm SP-1002">Xóa</button></td></tr>
+                <tr><td>SP-1003</td><td><img class="preview-img" src="images/products/3.jpg" alt="sp3"></td><td>Dây điện dân dụng 2x1.5</td><td>Dây điện</td><td>35.000đ</td><td>9</td><td><span class="status-badge warning">Sắp hết hàng</span></td><td class="row-actions"><button class="btn btn-sm btn-outline-primary btn-edit">Sửa</button><button class="btn btn-sm btn-outline-danger btn-delete" data-name="sản phẩm SP-1003">Xóa</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <footer class="sticky-footer">
+      <div class="container">
+        <div class="text-center"><small>Copyright &copy; <span id="currentYear">2026</span> Admin - All rights reserved.</small></div>
+      </div>
+    </footer>
+
+    <a class="scroll-to-top rounded" href="#page-top"><i class="fa fa-angle-up"></i></a>
+
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
+    <script src="vendor/datatables/jquery.dataTables.js"></script>
+    <script src="vendor/datatables/dataTables.bootstrap4.js"></script>
+    <script src="js/admin-datatables.js"></script>
+    <script src="js/admin.js"></script>
+    <script src="js/sb-admin2-theme.js"></script>
+    <script src="js/admin-pro.js"></script>
+  </div>
+</body>
+</html>
+
+

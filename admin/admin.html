@@ -1,0 +1,255 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Trang quản trị tổng quan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="vendor/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+  <link href="vendor/datatables/dataTables.bootstrap4.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style-admin.css">
+  <link rel="stylesheet" href="css/sb-admin2-theme.css">
+  <link rel="stylesheet" href="css/admin-pro.css">
+</head>
+<body class="fixed-nav sticky-footer bg-dark admin-shell" id="page-top">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top" id="mainNav">
+    <a class="navbar-brand" href="admin.html">TRANG CHỦ ADMIN</a>
+    <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarResponsive">
+      <ul class="navbar-nav navbar-sidenav" id="exampleAccordion">
+        <li class="nav-item" data-toggle="tooltip" data-placement="right" title="Tổng quan">
+          <a class="nav-link" href="admin.html"><i class="fa fa-fw fa-dashboard"></i><span class="nav-link-text">Tổng quan</span></a>
+        </li>
+        <li class="nav-item" data-toggle="tooltip" data-placement="right" title="Thống kê doanh thu">
+          <a class="nav-link" href="thongke.html"><i class="fa fa-fw fa-area-chart"></i><span class="nav-link-text">Thống kê doanh thu</span></a>
+        </li>
+        <li class="nav-item" data-toggle="tooltip" data-placement="right" title="Quản lý tài khoản">
+          <a class="nav-link" href="qltk.html"><i class="fa fa-fw fa-table"></i><span class="nav-link-text">Quản lý tài khoản</span></a>
+        </li>
+        <li class="nav-item" data-toggle="tooltip" data-placement="right" title="Quản lý sản phẩm">
+          <a class="nav-link" href="qlsp1.html"><i class="fa fa-fw fa-cubes"></i><span class="nav-link-text">Quản lý sản phẩm</span></a>
+        </li>
+        <li class="nav-item" data-toggle="tooltip" data-placement="right" title="Quản lý đơn hàng">
+          <a class="nav-link" href="qldh.html"><i class="fa fa-fw fa-shopping-cart"></i><span class="nav-link-text">Quản lý đơn hàng</span></a>
+        </li>
+        <li class="nav-item" data-toggle="tooltip" data-placement="right" title="Quản lý hình ảnh">
+          <a class="nav-link" href="qlslide.html"><i class="fa fa-fw fa-image"></i><span class="nav-link-text">Quản lý hình ảnh</span></a>
+        </li>
+      </ul>
+
+      <ul class="navbar-nav sidenav-toggler">
+        <li class="nav-item"><a class="nav-link text-center" id="sidenavToggler"><i class="fa fa-fw fa-angle-left"></i></a></li>
+      </ul>
+
+      <ul class="navbar-nav ml-auto admin-top-actions align-items-center">
+        <li class="nav-item mr-2">
+          <form class="form-inline admin-global-search">
+            <div class="input-group">
+              <input class="form-control" id="adminGlobalSearch" type="text" placeholder="Tìm kiếm nhanh...">
+              <div class="input-group-append">
+                <button class="btn btn-primary" type="button"><i class="fa fa-search"></i></button>
+              </div>
+            </div>
+          </form>
+        </li>
+        <li class="nav-item dropdown no-arrow mx-1">
+          <a class="nav-link dropdown-toggle" href="#" id="alertsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            <i class="fa fa-bell-o fa-fw"></i>
+            <span class="badge badge-danger badge-counter">3</span>
+          </a>
+          <div class="dropdown-menu dropdown-menu-right shadow" aria-labelledby="alertsDropdown">
+            <span class="dropdown-item-text font-weight-bold">Thông báo mới</span>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item" href="#">2 đơn hàng đang chờ xác nhận</a>
+            <a class="dropdown-item" href="#">Tồn kho sản phẩm #SP102 thấp</a>
+            <a class="dropdown-item" href="#">Khách hàng mới vừa đăng ký</a>
+          </div>
+        </li>
+        <li class="nav-item dropdown no-arrow">
+          <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            <i class="fa fa-user-circle-o fa-fw"></i>
+          </a>
+          <div class="dropdown-menu dropdown-menu-right shadow" aria-labelledby="userDropdown">
+            <a class="dropdown-item" href="#"><i class="fa fa-user mr-2"></i>Thông tin tài khoản</a>
+            <a class="dropdown-item" href="#"><i class="fa fa-cog mr-2"></i>Cài đặt</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item" href="../login.html"><i class="fa fa-sign-out mr-2"></i>Đăng xuất</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="content-wrapper">
+    <div class="container-fluid">
+      <div class="admin-page-heading">
+        <div>
+          <h1>Tổng quan hệ thống</h1>
+          <div class="meta">Giám sát KPI bán hàng và vận hành theo thời gian thực.</div>
+        </div>
+      </div>
+
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="admin.html">Bảng điều khiển</a></li>
+        <li class="breadcrumb-item active">Tổng quan</li>
+      </ol>
+
+      <div class="row">
+        <div class="col-xl-3 col-md-6 mb-3">
+          <div class="card metric-card">
+            <div class="card-body">
+              <div class="label">Đơn hàng hôm nay</div>
+              <div class="value">154</div>
+              <div class="trend up"><i class="fa fa-arrow-up"></i> +12.4% so với hôm qua</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-md-6 mb-3">
+          <div class="card metric-card success">
+            <div class="card-body">
+              <div class="label">Doanh thu hôm nay</div>
+              <div class="value">126.5M</div>
+              <div class="trend up"><i class="fa fa-arrow-up"></i> +8.1% theo tuần</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-md-6 mb-3">
+          <div class="card metric-card warning">
+            <div class="card-body">
+              <div class="label">Tồn kho thấp</div>
+              <div class="value">18 SKU</div>
+              <div class="trend down"><i class="fa fa-arrow-down"></i> cần nhập thêm</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-md-6 mb-3">
+          <div class="card metric-card danger">
+            <div class="card-body">
+              <div class="label">Ticket hỗ trợ</div>
+              <div class="value">7</div>
+              <div class="trend up"><i class="fa fa-arrow-up"></i> 2 ticket ưu tiên cao</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mb-3">
+        <div class="col-lg-8">
+          <div class="card mb-3">
+            <div class="card-header"><i class="fa fa-area-chart"></i> Doanh thu theo tháng (VND)</div>
+            <div class="card-body"><canvas id="myAreaChart" width="100%" height="30"></canvas></div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="summary-card mb-3">
+            <h5>Hiệu suất vận hành</h5>
+            <p>94.2% đơn hàng xử lý trong 24 giờ.</p>
+            <hr>
+            <p><strong>Tỉ lệ hoàn:</strong> 1.8%</p>
+            <p><strong>Tỉ lệ hủy:</strong> 0.6%</p>
+            <p><strong>CSAT:</strong> 4.8/5</p>
+          </div>
+          <div class="summary-card">
+            <h5>Cảnh báo</h5>
+            <p>Pin Rocket SMF 100Ah còn dưới 10 sản phẩm.</p>
+            <p>03 hóa đơn chờ đối soát cổng thanh toán.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-8">
+          <div class="card mb-3">
+            <div class="card-header"><i class="fa fa-bar-chart"></i> Doanh thu theo quý (VND)</div>
+            <div class="card-body"><canvas id="myBarChart" width="100" height="45"></canvas></div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="card mb-3">
+            <div class="card-header"><i class="fa fa-pie-chart"></i> Cơ cấu chi phí năm</div>
+            <div class="card-body"><canvas id="myPieChart" width="100%" height="100"></canvas></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card mb-3">
+        <div class="card-header d-flex justify-content-between align-items-center">
+          <span><i class="fa fa-table"></i> Đơn hàng mới nhất</span>
+          <div class="admin-toolbar">
+            <a href="qldh.html" class="btn-soft">Xem tất cả đơn hàng</a>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="table-responsive">
+            <table class="table table-bordered table-hover" id="dataTable" width="100%" cellspacing="0">
+              <thead>
+                <tr>
+                  <th>Mã đơn</th>
+                  <th>Khách hàng</th>
+                  <th>Tổng tiền</th>
+                  <th>Thanh toán</th>
+                  <th>Trạng thái</th>
+                  <th>Thao tác</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-status="processing">
+                  <td class="order-code">#DH1029</td>
+                  <td>Nguyễn Văn A</td>
+                  <td>2.400.000đ</td>
+                  <td>COD</td>
+                  <td><span class="status-badge warning">Đang xử lý</span></td>
+                  <td class="row-actions"><a href="qldh.html" class="btn btn-sm btn-outline-primary btn-edit">Chi tiết</a></td>
+                </tr>
+                <tr data-status="done">
+                  <td class="order-code">#DH1030</td>
+                  <td>Trần Thị B</td>
+                  <td>1.150.000đ</td>
+                  <td>Online</td>
+                  <td><span class="status-badge success">Đã hoàn tất</span></td>
+                  <td class="row-actions"><a href="qldh.html" class="btn btn-sm btn-outline-primary btn-edit">Chi tiết</a></td>
+                </tr>
+                <tr data-status="pending">
+                  <td class="order-code">#DH1031</td>
+                  <td>Lê Minh C</td>
+                  <td>780.000đ</td>
+                  <td>Chuyển khoản</td>
+                  <td><span class="status-badge info">Chờ xác nhận</span></td>
+                  <td class="row-actions"><a href="qldh.html" class="btn btn-sm btn-outline-primary btn-edit">Chi tiết</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <footer class="sticky-footer">
+      <div class="container">
+        <div class="text-center"><small>Copyright &copy; <span id="currentYear">2026</span> Admin - All rights reserved.</small></div>
+      </div>
+    </footer>
+
+    <a class="scroll-to-top rounded" href="#page-top"><i class="fa fa-angle-up"></i></a>
+
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
+    <script src="vendor/chart.js/Chart.min.js"></script>
+    <script src="js/admin-charts.js"></script>
+    <script src="vendor/datatables/jquery.dataTables.js"></script>
+    <script src="vendor/datatables/dataTables.bootstrap4.js"></script>
+    <script src="js/admin-datatables.js"></script>
+    <script src="js/admin.js"></script>
+    <script src="js/sb-admin2-theme.js"></script>
+    <script src="js/admin-pro.js"></script>
+  </div>
+</body>
+</html>
+
+
